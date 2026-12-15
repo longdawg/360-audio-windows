@@ -1,0 +1,30 @@
+:root { color-scheme: dark; font-family: "Segoe UI", Arial, sans-serif; background: #0b1018; color: #f1f5fc; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% 34%, #14253a 0%, #0b1018 55%, #080b11 100%); }
+.app-shell { width: 100%; max-width: 520px; min-height: 650px; margin: 0 auto; padding: 28px 34px 22px; display: flex; flex-direction: column; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-mark { width: 36px; height: 36px; border: 1px solid #4ed4ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; gap: 3px; box-shadow: 0 0 22px #37c8ff26; }
+.brand-mark span { width: 3px; border-radius: 3px; background: #65dcff; display: block; }
+.brand-mark span:nth-child(1) { height: 10px; }.brand-mark span:nth-child(2) { height: 20px; }.brand-mark span:nth-child(3) { height: 13px; }
+.brand-name { font-weight: 800; letter-spacing: 3px; font-size: 15px; }.brand-subtitle { color: #7e91a9; font-size: 9px; letter-spacing: 2px; margin-top: 4px; }
+.orb-section { text-align: center; padding: 24px 0 20px; }
+.orb { margin: 0 auto 18px; width: 226px; height: 226px; position: relative; display: grid; place-items: center; }
+.orb-ring { position: absolute; border: 1px solid #43cfff3b; border-radius: 50%; inset: 9px; transform: rotate(-24deg) scaleY(.76); }
+.ring-two { inset: 24px; transform: rotate(34deg) scaleY(.76); border-color: #886fff44; }
+.orb-core { width: 142px; height: 142px; border-radius: 50%; border: 1px solid #5bd8ff88; display: grid; place-items: center; background: radial-gradient(circle at 40% 35%, #1e4d67, #101d2d 70%); box-shadow: 0 0 48px #36bfff20, inset 0 0 30px #4ccfff15; }
+#orb-symbol { color: #b8efff; font-size: 27px; font-weight: 300; letter-spacing: 2px; }
+.orb.active .orb-ring { border-color: #54dfffaa; box-shadow: 0 0 22px #4ddaff20; animation: breathe 3.4s ease-in-out infinite alternate; }
+.orb.active .ring-two { animation-delay: -1.7s; }.orb.active .orb-core { box-shadow: 0 0 65px #36bfff44, inset 0 0 34px #4ccfff28; }
+@keyframes breathe { from { transform: rotate(-24deg) scaleY(.72) scale(1); opacity: .65; } to { transform: rotate(24deg) scaleY(.82) scale(1.08); opacity: 1; } }
+.status-title { font-size: 20px; font-weight: 650; letter-spacing: .2px; }.status-copy { margin: 8px auto 0; color: #8797ad; font-size: 12px; line-height: 1.5; max-width: 330px; }
+.mode-card { background: #111a26c9; border: 1px solid #25354a; border-radius: 16px; padding: 15px; }
+.section-label { color: #8194ac; font-size: 9px; letter-spacing: 2px; font-weight: 700; margin: 0 0 12px 3px; }
+.mode-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mode-button { min-height: 88px; background: #141f2d; border: 1px solid #2b3b50; border-radius: 12px; color: #aebbd0; padding: 10px; display: flex; flex-direction: column; align-items: flex-start; text-align: left; cursor: pointer; transition: .18s ease; }
+.mode-button:hover { border-color: #5b9bb8; }.mode-button.selected { background: #142c3d; border-color: #42c8f2; color: #f3fbff; box-shadow: inset 0 0 18px #37caff0b; }
+.mode-icon { font-size: 16px; color: #69dfff; margin-bottom: 5px; }.mode-name { font-size: 13px; font-weight: 700; }.mode-hint { font-size: 10px; color: #8398b1; margin-top: 4px; }
+.power-button { width: 100%; height: 58px; margin: 20px 0 10px; border: 0; border-radius: 13px; background: linear-gradient(100deg, #43bfe9, #5879f4); color: #06121c; font-weight: 800; font-size: 12px; letter-spacing: 1.1px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; box-shadow: 0 10px 30px #39bfff24; transition: transform .15s, filter .15s; }
+.power-button:hover { filter: brightness(1.09); transform: translateY(-1px); }.power-button:disabled { opacity: .55; cursor: wait; transform: none; }.power-button.is-on { background: linear-gradient(100deg, #ff8c74, #ee5b7b); color: #210b12; }
+.power-icon { font-size: 20px; font-weight: 400; }.footer { margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 8px; color: #7e8da3; font-size: 10px; letter-spacing: .35px; padding-top: 14px; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: #68758a; }.status-dot.on { background: #55e1a5; box-shadow: 0 0 10px #55e1a588; }
+.error { margin-top: 12px; color: #ffb9b9; background: #381d27; border: 1px solid #783647; border-radius: 9px; padding: 10px 12px; font-size: 11px; line-height: 1.45; }

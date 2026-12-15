@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; media-src 'self' blob:;">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>360° AUDIO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div>
+        <div class="brand-name">360° AUDIO</div>
+        <div class="brand-subtitle">SPATIAL LISTENING</div>
+      </div>
+    </header>
+
+    <section class="orb-section" aria-label="Spatial audio status">
+      <div class="orb" id="orb">
+        <div class="orb-ring ring-one"></div>
+        <div class="orb-ring ring-two"></div>
+        <div class="orb-core"><span id="orb-symbol">360°</span></div>
+      </div>
+      <div class="status-title" id="status-title">Ready when you are</div>
+      <div class="status-copy" id="status-copy">Your PC audio will be processed through your headphones.</div>
+    </section>
+
+    <section class="mode-card" aria-label="Listening mode">
+      <div class="section-label">CHOOSE YOUR SOUND</div>
+      <div class="mode-switch" role="group" aria-label="Listening mode">
+        <button class="mode-button selected" id="cinema-mode" type="button" aria-pressed="true">
+          <span class="mode-icon">◉</span>
+          <span class="mode-name">Cinema</span>
+          <span class="mode-hint">Wide & immersive</span>
+        </button>
+        <button class="mode-button" id="studio-mode" type="button" aria-pressed="false">
+          <span class="mode-icon">⌁</span>
+          <span class="mode-name">Studio</span>
+          <span class="mode-hint">Natural & clear</span>
+        </button>
+      </div>
+    </section>
+
+    <button class="power-button" id="power-button" type="button">
+      <span class="power-icon" aria-hidden="true">⏻</span>
+      <span id="power-label">TURN ON 360° AUDIO</span>
+    </button>
+
+    <footer class="footer">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="footer-status">OFF · Your normal sound is unchanged</span>
+    </footer>
+    <div class="error" id="error-message" role="alert" hidden></div>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

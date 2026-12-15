@@ -1,0 +1,46 @@
+{
+  "name": "360-audio",
+  "version": "0.2.0",
+  "description": "A simple Windows system-audio spatial listening prototype",
+  "main": "src/main.js",
+  "author": "360 AUDIO",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis portable --x64"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "com.360audio.desktop",
+    "productName": "360 AUDIO",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "artifactName": "360-AUDIO-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "portable": {
+      "artifactName": "360-AUDIO-Portable-${version}.${ext}"
+    }
+  }
+}
